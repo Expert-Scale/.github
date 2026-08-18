@@ -28,7 +28,7 @@ Our proprietary platform combines advanced AI models with voice technology to cr
 
 Built on enterprise-grade cloud infrastructure with cutting-edge AI models:
 
-- **Advanced AI Models** - Claude Sonnet 4, GPT-4, and custom fine-tuned models
+- **Advanced AI Models** - Claude Sonnet 4, Google Gemini, and custom fine-tuned models
 - **Voice Technology** - Real-time voice synthesis and conversation management
 - **Cloud Infrastructure** - Scalable, secure, and highly available platform
 - **Knowledge Processing** - Semantic search and intelligent content organization
